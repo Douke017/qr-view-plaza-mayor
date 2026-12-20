@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Plaza Mayor QR TV</string>
+    <string name="kiosk_menu_title">Plaza Mayor · Pantalla QR</string>
+    <string name="kiosk_menu_reload">Recargar pantalla</string>
+    <string name="kiosk_menu_reconnect">Reconectar en vivo</string>
+    <string name="kiosk_menu_change_url">Cambiar URL del servidor</string>
+    <string name="kiosk_menu_clear_session">Borrar sesión y caché</string>
+    <string name="kiosk_menu_exit">Salir de la aplicación</string>
+    <string name="kiosk_back_hint">Presiona Atrás 2 veces para abrir el menú</string>
+    <string name="kiosk_url_dialog_title">URL de la pantalla</string>
+    <string name="kiosk_url_save">Guardar y abrir</string>
+    <string name="kiosk_url_reset">Predeterminada</string>
+    <string name="kiosk_cancel">Cancelar</string>
+    <string name="kiosk_offline_title">Sin conexión con el servidor</string>
+    <string name="kiosk_offline_detail">Verifica el Wi-Fi del Chromecast. Reintentando automáticamente cada 10 s…</string>
+    <string name="kiosk_retry_now">Reintentar ahora</string>
+    <string name="kiosk_open_menu">Opciones</string>
+    <string name="kiosk_badge_qr">QR</string>
+    <string name="kiosk_invalid_url">Ingresa una URL HTTPS válida</string>
+</resources>

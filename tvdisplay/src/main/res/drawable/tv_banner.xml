@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark Slate TV Card Background -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle Emerald Accent Band -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M0,166h320v14h-320z" />
+
+    <!-- Left QR Badge -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M38,40h92a14,14 0,0 1,14 14v72a14,14 0,0 1,-14 14h-92a14,14 0,0 1,-14 -14v-72a14,14 0,0 1,14 -14z" />
+
+    <!-- QR Finder Squares inside Badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,56h26v26h-26zM48,62v14h14v-14zM52,66h6v6h-6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,56h26v26h-26zM106,62v14h14v-14zM110,66h6v6h-6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,98h26v26h-26zM48,104v14h14v-14zM52,108h6v6h-6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,56h12v12h-12zM78,76h12v12h-12zM78,98h12v26h-12zM100,98h10v10h-10zM116,98h10v10h-10zM108,112h18v12h-18z" />
+
+    <!-- Right Receipt Card Preview Graphic -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M168,40h118a10,10 0,0 1,10 10v80a10,10 0,0 1,-10 10h-118a10,10 0,0 1,-10 -10v-80a10,10 0,0 1,10 -10z" />
+
+    <!-- Green Check Circle -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M192,62m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M186,62 L190,66 L198,58" />
+
+    <!-- Stylized Display Lines -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M214,56h64a4,4 0,0 1,4 4v4a4,4 0,0 1,-4 4h-64a4,4 0,0 1,-4 -4v-4a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M180,88h76a6,6 0,0 1,6 6v6a6,6 0,0 1,-6 6h-76a6,6 0,0 1,-6 -6v-6a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M180,118h96a3,3 0,0 1,3 3v3a3,3 0,0 1,-3 3h-96a3,3 0,0 1,-3 -3v-3a3,3 0,0 1,3 -3z" />
+</vector>

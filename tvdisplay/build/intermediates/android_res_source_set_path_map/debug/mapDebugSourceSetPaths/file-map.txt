@@ -1,0 +1,8 @@
+com.plazamayor.qrview.tv.tvdisplay-pngs-0 E:\AndroidStudioProjects\tvdisplay\build\generated\res\pngs\debug
+com.plazamayor.qrview.tv.tvdisplay-updated_navigation_xml-1 E:\AndroidStudioProjects\tvdisplay\build\generated\updated_navigation_xml\debug
+com.plazamayor.qrview.tv.tvdisplay-packageDebugResources-2 E:\AndroidStudioProjects\tvdisplay\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.plazamayor.qrview.tv.tvdisplay-packageDebugResources-3 E:\AndroidStudioProjects\tvdisplay\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.plazamayor.qrview.tv.tvdisplay-debug-4 E:\AndroidStudioProjects\tvdisplay\build\intermediates\merged_res\debug\mergeDebugResources
+com.plazamayor.qrview.tv.tvdisplay-debug-5 E:\AndroidStudioProjects\tvdisplay\src\debug\res
+com.plazamayor.qrview.tv.tvdisplay-main-6 E:\AndroidStudioProjects\tvdisplay\src\main\res
+gradleHome-0 C:\Users\dougl\.gradle

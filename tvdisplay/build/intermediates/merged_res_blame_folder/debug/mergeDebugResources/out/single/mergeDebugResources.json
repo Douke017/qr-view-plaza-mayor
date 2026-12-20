@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.plazamayor.qrview.tv.tvdisplay-debug-19:/drawable_tv_banner.xml.flat",
+        "source": "com.plazamayor.qrview.tv.tvdisplay-main-21:/drawable/tv_banner.xml"
+    },
+    {
+        "merged": "com.plazamayor.qrview.tv.tvdisplay-debug-19:/drawable_ic_tv_launcher.xml.flat",
+        "source": "com.plazamayor.qrview.tv.tvdisplay-main-21:/drawable/ic_tv_launcher.xml"
+    }
+]

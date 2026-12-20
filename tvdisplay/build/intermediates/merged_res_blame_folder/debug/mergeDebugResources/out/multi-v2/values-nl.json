@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.plazamayor.qrview.tv.tvdisplay-mergeDebugResources-17:/values-nl/values-nl.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\dougl\\.gradle\\caches\\9.9.3\\transforms\\ac84ec1f45c78a7c8f7ec747f2c16449\\transformed\\core-1.10.1\\res\\values-nl\\values-nl.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,157,259,359,459,566,670,789",
+                        "endColumns": "101,101,99,99,106,103,118,100",
+                        "endOffsets": "152,254,354,454,561,665,784,885"
+                    }
+                }
+            ]
+        }
+    ]
+}

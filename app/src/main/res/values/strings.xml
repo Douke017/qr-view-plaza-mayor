@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">QR View Plaza Mayor</string>
+    <string name="notification_listener_label">Escucha de Pagos QR (Yape Bolivia)</string>
+</resources>

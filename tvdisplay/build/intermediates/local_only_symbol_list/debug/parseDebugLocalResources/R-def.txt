@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color kiosk_bg
+drawable ic_tv_launcher
+drawable tv_banner
+string app_name
+string kiosk_back_hint
+string kiosk_badge_qr
+string kiosk_cancel
+string kiosk_invalid_url
+string kiosk_menu_change_url
+string kiosk_menu_clear_session
+string kiosk_menu_exit
+string kiosk_menu_reconnect
+string kiosk_menu_reload
+string kiosk_menu_title
+string kiosk_offline_detail
+string kiosk_offline_title
+string kiosk_open_menu
+string kiosk_retry_now
+string kiosk_url_dialog_title
+string kiosk_url_reset
+string kiosk_url_save
+style Theme.PlazaMayorTvKiosk
